@@ -1,0 +1,132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad9c2b146a2224731b5762c7214d3ecf, type: 3}
+  m_Name: test1
+  m_EditorClassIdentifier: 
+  Nodes:
+  - Guid: 0848ee50055e4e2f927babaa20cb8661
+    NodeType: 6
+    Priority: 0
+    Position: {x: 413, y: 188}
+    parameterJson: '{"ParameterList":[{"Name":"Key","Typename":"","Value":"pos"},{"Name":"Value","Typename":"","Value":"pos2"}]}'
+  - Guid: 80e9cfdd4f3e491686ae49c0a3b85002
+    NodeType: 6
+    Priority: 0
+    Position: {x: 413, y: 33}
+    parameterJson: '{"ParameterList":[{"Name":"Key","Typename":"","Value":"pos"},{"Name":"Value","Typename":"","Value":"pos1"}]}'
+  - Guid: 050b65d813ac43b9913fd2e5017763fe
+    NodeType: 4
+    Priority: 0
+    Position: {x: 239, y: 173}
+    parameterJson: '{"ParameterList":[]}'
+  - Guid: b89ab00c014a4aab80ed38809f62f53b
+    NodeType: 8
+    Priority: 0
+    Position: {x: 665, y: 271}
+    parameterJson: 
+  - Guid: ff36695f015f4f2ca8371bdd04136fe7
+    NodeType: 6
+    Priority: 0
+    Position: {x: 413, y: 346}
+    parameterJson: '{"ParameterList":[{"Name":"Key","Typename":"","Value":"pos"},{"Name":"Value","Typename":"","Value":"pos3"}]}'
+  - Guid: ccd8144cd5f24cac9ac302a2d10d1754
+    NodeType: 5
+    Priority: 200
+    Position: {x: 913, y: 167}
+    parameterJson: '{"ParameterList":[{"Name":"CheckType","Typename":"","Value":"3"},{"Name":"TargetName","Typename":"","Value":"pos"},{"Name":"Distance","Typename":"","Value":"1"}]}'
+  - Guid: 2048e62f8ca74627ab028def757c86f5
+    NodeType: 2
+    Priority: 0
+    Position: {x: 1169, y: 167}
+    parameterJson: '{"ParameterList":[{"Name":"Target","Typename":"","Value":"pos"}]}'
+  - Guid: ea97d04570944ae4af7535f741eb8012
+    NodeType: 3
+    Priority: 100
+    Position: {x: 913, y: 439}
+    parameterJson: '{"ParameterList":[{"Name":"Wait","Typename":"","Value":"1"}]}'
+  - Guid: 3100a262c190441c8a1c4372c4fa59cb
+    NodeType: 6
+    Priority: 0
+    Position: {x: 413, y: 538}
+    parameterJson: '{"ParameterList":[{"Name":"Key","Typename":"","Value":"pos"},{"Name":"Value","Typename":"","Value":"pos4"}]}'
+  - Guid: 59d6eaa655a640ffb228131f86aa45e2
+    NodeType: 1
+    Priority: 0
+    Position: {x: -60, y: 16}
+    parameterJson: 
+  - Guid: 0a7b400110174763a1dfda19323b7496
+    NodeType: 7
+    Priority: 0
+    Position: {x: 84, y: 16}
+    parameterJson: 
+  - Guid: f4021f35eb2f4423a9e482bb046d1e79
+    NodeType: 7
+    Priority: 1
+    Position: {x: 246, y: -250}
+    parameterJson: 
+  - Guid: 11bde44b0f0d456eaec607ed000ce790
+    NodeType: 5
+    Priority: 200
+    Position: {x: 413, y: -462}
+    parameterJson: '{"ParameterList":[{"Name":"CheckType","Typename":"","Value":"1"},{"Name":"TargetName","Typename":"","Value":"PlayerPos"},{"Name":"Distance","Typename":"","Value":"1.5"}]}'
+  - Guid: 06c3eac7d10b490a9f332c4aeff3402a
+    NodeType: 5
+    Priority: 100
+    Position: {x: 413, y: -194}
+    parameterJson: '{"ParameterList":[{"Name":"CheckType","Typename":"","Value":"1"},{"Name":"TargetName","Typename":"","Value":"PlayerPos"},{"Name":"Distance","Typename":"","Value":"4"}]}'
+  - Guid: 721d3b9eb6ac4ba48c21cceaee83160f
+    NodeType: 9
+    Priority: 0
+    Position: {x: 651, y: -462}
+    parameterJson: '{"ParameterList":[{"Name":"Target","Typename":"","Value":"PlayerPos"},{"Name":"CoolTime","Typename":"","Value":"2"}]}'
+  - Guid: 661fd8d34f5b4d58839a526bdb3bc7a8
+    NodeType: 2
+    Priority: 0
+    Position: {x: 651, y: -194}
+    parameterJson: '{"ParameterList":[{"Name":"Target","Typename":"","Value":"PlayerPos"}]}'
+  Edges:
+  - fromNodeGuid: 050b65d813ac43b9913fd2e5017763fe
+    toNodeGuid: 80e9cfdd4f3e491686ae49c0a3b85002
+  - fromNodeGuid: 050b65d813ac43b9913fd2e5017763fe
+    toNodeGuid: 0848ee50055e4e2f927babaa20cb8661
+  - fromNodeGuid: 050b65d813ac43b9913fd2e5017763fe
+    toNodeGuid: ff36695f015f4f2ca8371bdd04136fe7
+  - fromNodeGuid: 050b65d813ac43b9913fd2e5017763fe
+    toNodeGuid: 3100a262c190441c8a1c4372c4fa59cb
+  - fromNodeGuid: 80e9cfdd4f3e491686ae49c0a3b85002
+    toNodeGuid: b89ab00c014a4aab80ed38809f62f53b
+  - fromNodeGuid: 0848ee50055e4e2f927babaa20cb8661
+    toNodeGuid: b89ab00c014a4aab80ed38809f62f53b
+  - fromNodeGuid: ff36695f015f4f2ca8371bdd04136fe7
+    toNodeGuid: b89ab00c014a4aab80ed38809f62f53b
+  - fromNodeGuid: 3100a262c190441c8a1c4372c4fa59cb
+    toNodeGuid: b89ab00c014a4aab80ed38809f62f53b
+  - fromNodeGuid: b89ab00c014a4aab80ed38809f62f53b
+    toNodeGuid: ccd8144cd5f24cac9ac302a2d10d1754
+  - fromNodeGuid: b89ab00c014a4aab80ed38809f62f53b
+    toNodeGuid: ea97d04570944ae4af7535f741eb8012
+  - fromNodeGuid: ccd8144cd5f24cac9ac302a2d10d1754
+    toNodeGuid: 2048e62f8ca74627ab028def757c86f5
+  - fromNodeGuid: 59d6eaa655a640ffb228131f86aa45e2
+    toNodeGuid: 0a7b400110174763a1dfda19323b7496
+  - fromNodeGuid: 0a7b400110174763a1dfda19323b7496
+    toNodeGuid: f4021f35eb2f4423a9e482bb046d1e79
+  - fromNodeGuid: f4021f35eb2f4423a9e482bb046d1e79
+    toNodeGuid: 11bde44b0f0d456eaec607ed000ce790
+  - fromNodeGuid: 11bde44b0f0d456eaec607ed000ce790
+    toNodeGuid: 721d3b9eb6ac4ba48c21cceaee83160f
+  - fromNodeGuid: 06c3eac7d10b490a9f332c4aeff3402a
+    toNodeGuid: 661fd8d34f5b4d58839a526bdb3bc7a8
+  - fromNodeGuid: f4021f35eb2f4423a9e482bb046d1e79
+    toNodeGuid: 06c3eac7d10b490a9f332c4aeff3402a
+  - fromNodeGuid: 0a7b400110174763a1dfda19323b7496
+    toNodeGuid: 050b65d813ac43b9913fd2e5017763fe
